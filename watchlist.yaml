@@ -1,0 +1,21 @@
+# Social media watchlist — the accounts the daily digest follows.
+# One `- ` entry per line; `[]` = empty section.
+# Edit this file on GitHub to change who is followed; the next daily run picks it up.
+
+instagram:
+  - 0xSojalSec
+  - vaibhavsisinty
+  - raycfu
+
+# Facebook: NOT followed. The original watchlist carried 11 Facebook profile
+# URLs, but there is no working logged-out pull: Meta shut down CrowdTangle in
+# Aug 2024, the Content Library is application-only, and profile/Page reads
+# need an authenticated session in the same Meta Account as the profiles.
+# See README.md ("Why Instagram only") for the full note.
+facebook: []
+
+# Threads: NOT followed yet. Public profiles are readable logged-out in a
+# browser (verified Dec 2026), but there is no stable public feed endpoint a
+# GitHub Actions job can call, and post content differs from Instagram.
+# Candidate for a future collector if a reliable surface appears.
+threads: []

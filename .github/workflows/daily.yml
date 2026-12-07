@@ -1,0 +1,33 @@
+name: daily-social-digest
+
+on:
+  schedule:
+    # 12:00 UTC daily (~4am PT / 5am PT in winter) — ahead of the morning read.
+    # GitHub may delay scheduled runs; the site shows the date it actually ran.
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect and build
+        run: python3 run_daily.py
+      - name: Commit and push if changed
+        run: |
+          git config user.name "social-digest-bot"
+          git config user.email "actions@github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "Daily digest $(date -u +%F)"
+            git push
+          fi
