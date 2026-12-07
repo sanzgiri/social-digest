@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-07T03:20:14.863564+00:00",
+ "coverage": [
+  {
+   "platform": "Instagram @0xSojalSec",
+   "status": "BLOCKED",
+   "detail": "Meta rate-limited the request (HTTP 429) — Instagram serves no public logged-out feed to datacenter IPs"
+  },
+  {
+   "platform": "Instagram @vaibhavsisinty",
+   "status": "BLOCKED",
+   "detail": "Meta rate-limited the request (HTTP 429) — Instagram serves no public logged-out feed to datacenter IPs"
+  },
+  {
+   "platform": "Instagram @raycfu",
+   "status": "BLOCKED",
+   "detail": "Meta rate-limited the request (HTTP 429) — Instagram serves no public logged-out feed to datacenter IPs"
+  },
+  {
+   "platform": "Facebook",
+   "status": "NOT COVERED",
+   "detail": "No public logged-out surface exists post-CrowdTangle; see Notes."
+  },
+  {
+   "platform": "Threads",
+   "status": "NOT COVERED",
+   "detail": "Readable logged-out in a browser; no stable endpoint for a scheduled job; see Notes."
+  }
+ ],
+ "accounts": [
+  {
+   "username": "0xSojalSec",
+   "status": "BLOCKED",
+   "posts": []
+  },
+  {
+   "username": "vaibhavsisinty",
+   "status": "BLOCKED",
+   "posts": []
+  },
+  {
+   "username": "raycfu",
+   "status": "BLOCKED",
+   "posts": []
+  }
+ ]
+}

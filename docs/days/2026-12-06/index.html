@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Digest — 2026-12-06</title>
+<style>
+body{font-family:system-ui,-apple-system,sans-serif;background:#111;color:#eee;max-width:880px;margin:0 auto;padding:20px}
+a{color:#7ab8ff} .card{background:#1b1b1f;border-radius:12px;margin:14px 0;overflow:hidden}
+.card img{width:100%;aspect-ratio:16/10;object-fit:contain;background:#000;display:block}
+.card .body{padding:12px 16px} .meta{color:#999;font-size:.85em;margin:0}
+.cap{margin:.5em 0} .why{color:#bbb;font-size:.9em} .new{color:#7dff9a;font-weight:700}
+table{border-collapse:collapse;width:100%} td{border-bottom:1px solid #333;padding:6px 8px;vertical-align:top}
+.none{color:#999} footer{color:#888;font-size:.85em;margin-top:32px}
+</style></head><body>
+<header><h1>Social Digest</h1>
+<p>2026-12-06 · Instagram watchlist digest — artifact links first, no hype.
+<a href="index.html">Today</a> · <a href="#notes">Notes &amp; limits</a></p></header>
+<h2>Coverage</h2>
+<table><tr><td>Instagram @0xSojalSec</td><td><b>BLOCKED</b></td><td>Meta rate-limited the request (HTTP 429) — Instagram serves no public logged-out feed to datacenter IPs</td></tr><tr><td>Instagram @vaibhavsisinty</td><td><b>BLOCKED</b></td><td>Meta rate-limited the request (HTTP 429) — Instagram serves no public logged-out feed to datacenter IPs</td></tr><tr><td>Instagram @raycfu</td><td><b>BLOCKED</b></td><td>Meta rate-limited the request (HTTP 429) — Instagram serves no public logged-out feed to datacenter IPs</td></tr><tr><td>Facebook</td><td><b>NOT COVERED</b></td><td>No public logged-out surface exists post-CrowdTangle; see Notes.</td></tr><tr><td>Threads</td><td><b>NOT COVERED</b></td><td>Readable logged-out in a browser; no stable endpoint for a scheduled job; see Notes.</td></tr></table>
+<h2>@0xSojalSec</h2>
+<p class="none">No posts pulled today — see coverage above.</p><h2>@vaibhavsisinty</h2>
+<p class="none">No posts pulled today — see coverage above.</p><h2>@raycfu</h2>
+<p class="none">No posts pulled today — see coverage above.</p>
+<h2 id="notes">Notes &amp; limits</h2>
+<footer>
+<p><b>Instagram only.</b> This digest follows the Instagram accounts in
+<code>watchlist.yaml</code>. Instagram has no official public feed for
+logged-out readers; the collector asks Meta's public web endpoint and
+reports BLOCKED on any day Meta refuses (rate limit / login wall) instead of
+inventing or proxying data.</p>
+<p><b>Facebook — not covered.</b> Meta shut down CrowdTangle in Aug 2024;
+the Content Library is application-only, and profile/Page reads need an
+authenticated session in the same Meta Account as the watched profiles.
+No public anonymous surface exists, so Facebook is reported as not covered
+rather than filled with scraped data.</p>
+<p><b>Threads — not covered yet.</b> Public Threads profiles are readable
+logged-out in a browser, but there is no stable public endpoint a scheduled
+job can call, and Threads content differs from the same accounts' Instagram
+posts. Revisit if a reliable surface appears.</p>
+<p><b>Link rule.</b> When a post's caption names an artifact (repo, paper,
+announcement), the card links that artifact; otherwise it links the post.</p>
+</footer></body></html>
